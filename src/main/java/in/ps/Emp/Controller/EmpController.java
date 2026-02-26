@@ -15,7 +15,7 @@ import in.ps.Emp.EmpService.EmpService;
 import in.ps.Emp.Entity.Employee;
 
 @Controller
-@RequestMapping("/employee123")//base path
+@RequestMapping("/employee")//base path
 public class EmpController {
 	
 	@Autowired
